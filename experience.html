@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Experience - Naga Vasuki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased relative">
+    <div class="bg-wave"></div>
+
+    <!-- Header -->
+    <header class="bg-amber-300 shadow-sm sticky top-0 z-40">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gray-900">
+                    <a href="index.html">Naga Vasuki</a>
+                </div>
+                <nav class="hidden md:flex space-x-6 nav-links">
+                    <a href="about.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">About</a>
+                    <a href="projects.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">Projects</a>
+                    <a href="experience.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300 active">Experience</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">Contact</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+             <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <a href="about.html" class="block py-2 text-gray-600 hover:text-amber-600">About</a>
+                <a href="projects.html" class="block py-2 text-gray-600 hover:text-amber-600">Projects</a>
+                <a href="experience.html" class="block py-2 text-gray-600 hover:text-amber-600">Experience</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-amber-600">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 z-10 relative">
+        <section id="experience" class="py-20">
+            <h2 class="section-title text-3xl font-bold mb-2">Journey So Far</h2>
+            <p class="text-gray-500 mb-12">My professional experience and academic background.</p>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Experience -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Experience</h3>
+                    <div class="relative pl-8 border-l-2 border-gray-200">
+                        <div class="absolute w-4 h-4 bg-amber-500 rounded-full -left-2 top-1.5"></div>
+                        <h4 class="font-bold text-lg">Volunteering Internship</h4>
+                        <p class="text-amber-600 font-medium">Indian Red Cross Society, Guntur</p>
+                        <p class="text-sm text-gray-500">Aug 2025 - Present</p>
+                        <p class="mt-2 text-gray-600">Contributed skills in media creation, digital outreach, and content editing for various campaigns and events.</p>
+                    </div>
+                </div>
+
+                <!-- Education & Certs -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Education & Certifications</h3>
+                    <div class="space-y-8">
+                         <div class="relative pl-8 border-l-2 border-gray-200">
+                             <div class="absolute w-4 h-4 bg-amber-500 rounded-full -left-2 top-1.5"></div>
+                            <h4 class="font-bold text-lg">Bachelor of Science (B.Sc)</h4>
+                            <p class="text-amber-600 font-medium">Indian Institute Of Technology Madras</p>
+                            <p class="text-sm text-gray-500">2025 - 2028</p>
+                        </div>
+                        <div class="relative pl-8 border-l-2 border-gray-200">
+                             <div class="absolute w-4 h-4 bg-amber-500 rounded-full -left-2 top-1.5"></div>
+                            <h4 class="font-bold text-lg">Career Essentials In Generative AI</h4>
+                            <p class="text-amber-600 font-medium">Microsoft & Linkedin Learning</p>
+                        </div>
+                        <div class="relative pl-8 border-l-2 border-gray-200">
+                             <div class="absolute w-4 h-4 bg-amber-500 rounded-full -left-2 top-1.5"></div>
+                            <h4 class="font-bold text-lg">Encoder-Decoder Architecture</h4>
+                            <p class="text-amber-600 font-medium">Google Cloud X Simplilearn SkillUp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Naga Vasuki. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

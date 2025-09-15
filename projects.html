@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - Naga Vasuki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased relative">
+    <div class="bg-wave"></div>
+
+    <!-- Header -->
+    <header class="bg-amber-300 shadow-sm sticky top-0 z-40">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gray-900">
+                    <a href="index.html">Naga Vasuki</a>
+                </div>
+                <nav class="hidden md:flex space-x-6 nav-links">
+                    <a href="about.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">About</a>
+                    <a href="projects.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300 active">Projects</a>
+                    <a href="experience.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">Experience</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-amber-600 font-medium transition duration-300">Contact</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+             <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <a href="about.html" class="block py-2 text-gray-600 hover:text-amber-600">About</a>
+                <a href="projects.html" class="block py-2 text-gray-600 hover:text-amber-600">Projects</a>
+                <a href="experience.html" class="block py-2 text-gray-600 hover:text-amber-600">Experience</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-amber-600">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 z-10 relative">
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <h2 class="section-title text-3xl font-bold mb-2">Projects</h2>
+            <p class="text-gray-500 mb-8">A selection of my work.</p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col">
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-xl font-bold mb-2">Smart Health Companion</h3>
+                        <p class="text-gray-600 mb-4">A healthcare access platform prototype. Built to compare hospital OPD load, lab test costs, and vaccine info. Includes features like AI-driven generic vs. branded medicine suggestions.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-amber-100 text-amber-800 text-sm font-medium px-2.5 py-0.5 rounded-full">HTML</span>
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-2.5 py-0.5 rounded-full">CSS</span>
+                            <span class="bg-yellow-100 text-yellow-800 text-sm font-medium px-2.5 py-0.5 rounded-full">JavaScript</span>
+                            <span class="bg-red-100 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col">
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-xl font-bold mb-2">Medicine AI Bot</h3>
+                        <p class="text-gray-600 mb-4">An AI-powered chatbot designed to provide information and answer queries about various medicines.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-100 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">AI/ML</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Bot Framework</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Naga Vasuki. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
+
